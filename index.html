@@ -1,0 +1,1173 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Serif+Display:ital@0;1&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Marcellus&family=Merienda:wght@300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Righteous&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Sintony:wght@400;700&family=Wix+Madefor+Text:ital,wght@0,400..800;1,400..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-..."
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="shortcut icon" href="img/favicon.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vestland Omsorg | Vi har tid til deg</title>
+  </head>
+  <body>
+    <!-- HEADER SECTION -->
+
+    <header>
+      <div class="container">
+        <nav class="navbar">
+          <a href="index.html" class="current nav-logo">
+            <img
+              src="img/vestland-omsorg.png"
+              class="logo"
+              alt="Vestland Omsorg logo"
+            />
+          </a>
+
+          <ul class="nav-menu">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link">Hjem</a>
+            </li>
+
+            <li class="nav-item nav-item-dropdown has-submenu">
+              <button
+                class="nav-link-toggle"
+                type="button"
+                aria-expanded="false"
+              >
+                <span>Tjenester</span>
+                <span class="nav-arrow">
+                  <i class="fa-solid fa-chevron-down"></i>
+                </span>
+              </button>
+
+              <div class="nav-dropdown">
+                <a href="hjemmehjelp.html" class="nav-dropdown-link"
+                  >Hjemmehjelp</a
+                >
+                <a href="avlastning.html" class="nav-dropdown-link"
+                  >Avlastning</a
+                >
+                <a href="vaskehjelp.html" class="nav-dropdown-link"
+                  >Vaskehjelp</a
+                >
+                <a href="flyttevask.html" class="nav-dropdown-link"
+                  >Flyttevask / utvask</a
+                >
+                <a href="bedriftsvask.html" class="nav-dropdown-link"
+                  >Vask for bedrift</a
+                >
+              </div>
+            </li>
+
+            <li class="nav-item">
+              <a href="omoss.html" class="nav-link" id="about">Om oss</a>
+            </li>
+
+            <li class="nav-item">
+              <a href="booking.html" class="nav-link">Bestill tjeneste</a>
+            </li>
+          </ul>
+
+          <div class="nav-actions">
+            <button class="search-toggle" id="openSearch" aria-label="Åpne søk">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <a href="kontakt.html" class="nav-contact-btn">Kontakt oss</a>
+
+            <button class="hamburger" aria-label="Åpne meny">
+              <span class="bar"></span>
+              <span class="bar"></span>
+              <span class="bar"></span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="vo-hero-section reveal-hero">
+      <div class="vo-hero-bg">
+        <video
+          class="vo-hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+        >
+          <source src="img/vestland-hero.mp4" type="video/mp4" />
+        </video>
+
+        <div class="vo-hero-video-overlay"></div>
+        <div class="vo-hero-video-overlay-soft"></div>
+      </div>
+
+      <div class="container">
+        <div class="vo-hero-grid">
+          <div class="vo-hero-content">
+            <div class="vo-rating">
+              <img src="img/gl.png" alt="Google" class="vo-rating-logo" />
+
+              <span class="vo-rating-score">4.5</span>
+
+              <div class="vo-rating-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+
+              <span class="vo-rating-text">Alle anmeldelser</span>
+            </div>
+
+            <h1>Trygg omsorg og praktisk hjelp når du trenger det mest</h1>
+
+            <p>
+              Vestland Omsorg tilbyr hjemmehjelp, avlastning, vaskehjelp,
+              flyttevask og vask for bedrift – med fokus på trygghet, kvalitet
+              og personlig oppfølging.
+            </p>
+
+            <div class="vo-hero-actions">
+              <a href="kontakt.html" class="vo-hero-btn vo-hero-btn-primary">
+                <span>Bestill tjeneste</span>
+                <span class="vo-hero-btn-icon">
+                  <i class="fa-solid fa-arrow-right"></i>
+                </span>
+              </a>
+
+              <a
+                href="tjenester.html"
+                class="vo-hero-btn vo-hero-btn-secondary"
+              >
+                Se våre tjenester
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+      <div class="search-overlay-inner">
+        <div class="search-overlay-top">
+          <button class="search-close" id="closeSearch" aria-label="Lukk søk">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass search-box-icon"></i>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Søk etter tjenester, informasjon eller kontakt"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="search-suggestions-wrap">
+          <h3>Populære søk</h3>
+
+          <div class="search-results" id="searchResults">
+            <a
+              class="search-result-item"
+              href="hjemmehjelp.html"
+              data-keywords="hjemmehjelp hjelp hjemme eldre praktisk bistand"
+            >
+              <span class="search-result-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </span>
+              <span class="search-result-text">Hjemmehjelp</span>
+              <span class="search-result-arrow">
+                <i class="fa-solid fa-arrow-right-long"></i>
+              </span>
+            </a>
+
+            <a
+              class="search-result-item"
+              href="avlastning.html"
+              data-keywords="avlastning omsorg eldre støtte hjelp"
+            >
+              <span class="search-result-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </span>
+              <span class="search-result-text">Avlastning</span>
+              <span class="search-result-arrow">
+                <i class="fa-solid fa-arrow-right-long"></i>
+              </span>
+            </a>
+
+            <a
+              class="search-result-item"
+              href="vaskehjelp.html"
+              data-keywords="vaskehjelp vask renhold hjemme"
+            >
+              <span class="search-result-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </span>
+              <span class="search-result-text">Vaskehjelp</span>
+              <span class="search-result-arrow">
+                <i class="fa-solid fa-arrow-right-long"></i>
+              </span>
+            </a>
+
+            <a
+              class="search-result-item"
+              href="flyttevask.html"
+              data-keywords="flyttevask utvask vask flytting"
+            >
+              <span class="search-result-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </span>
+              <span class="search-result-text">Flyttevask / utvask</span>
+              <span class="search-result-arrow">
+                <i class="fa-solid fa-arrow-right-long"></i>
+              </span>
+            </a>
+
+            <a
+              class="search-result-item"
+              href="bedriftsvask.html"
+              data-keywords="vask bedrift kontor renhold næring"
+            >
+              <span class="search-result-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </span>
+              <span class="search-result-text">Vask for bedrift</span>
+              <span class="search-result-arrow">
+                <i class="fa-solid fa-arrow-right-long"></i>
+              </span>
+            </a>
+
+            <a
+              class="search-result-item"
+              href="kontakt.html"
+              data-keywords="kontakt telefon epost hjelp adresse"
+            >
+              <span class="search-result-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </span>
+              <span class="search-result-text">Kontakt oss</span>
+              <span class="search-result-arrow">
+                <i class="fa-solid fa-arrow-right-long"></i>
+              </span>
+            </a>
+          </div>
+
+          <p class="search-no-results" id="searchNoResults">
+            Ingen treff. Prøv et annet søkeord.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <section class="vo-advantage-section">
+      <div class="container">
+        <div class="vo-advantage-head">
+          <span class="vo-advantage-eyebrow">VESTLAND OMSORG FORDELEN</span>
+
+          <h2>
+            Mer enn bare tjenester.
+            <span>Trygghet, kvalitet og omsorg i hverdagen.</span>
+          </h2>
+
+          <p>
+            Vestland Omsorg tilbyr fleksible og pålitelige tjenester for
+            familier, eldre og bedrifter. Med fokus på personlig oppfølging,
+            praktisk hjelp og høy kvalitet gjør vi hverdagen enklere, tryggere
+            og mer forutsigbar for dem som trenger det mest.
+          </p>
+        </div>
+
+        <div class="vo-advantage-grid">
+          <article class="vo-advantage-card">
+            <div class="vo-advantage-blob" aria-hidden="true"></div>
+            <h3>Hjemmehjelp</h3>
+            <h4>Praktisk støtte i hjemmet</h4>
+            <p>
+              Vi hjelper med oppgaver i hverdagen slik at kunder og familier får
+              mer ro, trygghet og overskudd.
+            </p>
+          </article>
+
+          <article class="vo-advantage-card">
+            <div class="vo-advantage-blob" aria-hidden="true"></div>
+            <h3>Avlastning</h3>
+            <h4>Omsorg med omtanke</h4>
+            <p>
+              Fleksible løsninger som gir pårørende støtte og gir brukeren
+              trygg, respektfull og menneskelig oppfølging.
+            </p>
+          </article>
+
+          <article class="vo-advantage-card">
+            <div class="vo-advantage-blob" aria-hidden="true"></div>
+            <h3>Vaskehjelp</h3>
+            <h4>Rent, ryddig og pålitelig</h4>
+            <p>
+              Vi leverer grundig renhold med fokus på kvalitet, trivsel og et
+              hjem eller arbeidsmiljø som føles godt å være i.
+            </p>
+          </article>
+
+          <article class="vo-advantage-card">
+            <div class="vo-advantage-blob" aria-hidden="true"></div>
+            <h3>Bedrift &amp; flyttevask</h3>
+            <h4>Profesjonelle løsninger</h4>
+            <p>
+              Fra flyttevask til bedriftsrenhold tilbyr vi effektive tjenester
+              med struktur, fleksibilitet og høy standard.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="vo-editorial-section">
+      <div class="container">
+        <div class="vo-editorial-grid">
+          <div class="vo-editorial-media-wrap">
+            <div class="vo-editorial-media">
+              <img src="img/maal.png" alt="Vestland Omsorg" />
+            </div>
+          </div>
+
+          <div class="vo-editorial-content">
+            <h2>Avlastning, støtte og hjelp tilpasset dine behov</h2>
+
+            <p>
+              Når hverdagen blir krevende, er vi her for å gi deg avlastning og
+              støtte. Vi skaper trygghet, ro og mer overskudd for både deg og
+              dine nærmeste.
+            </p>
+
+            <a href="omoss.html" class="vo-editorial-btn">
+              <span class="vo-editorial-btn-text">Mer om Avlastning →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="vo-benefits-section">
+      <div class="container">
+        <div class="vo-benefits-head">
+          <div class="vo-benefits-eyebrow">
+            <span class="vo-benefits-eyebrow-dot"></span>
+            <span>FORDELER</span>
+          </div>
+
+          <h2>En enklere, tryggere og mer forutsigbar hverdag</h2>
+
+          <p>
+            Med riktig hjelp i hverdagen får du mer tid, mindre stress og
+            trygghet i at alt blir gjort – akkurat når du trenger det.
+          </p>
+        </div>
+
+        <div class="vo-benefits-grid">
+          <article class="vo-benefit-card">
+            <div class="vo-benefit-icon">
+              <img src="img/timing.png" alt="" />
+            </div>
+            <h3>Mer tid i hverdagen</h3>
+            <p>
+              Slipp å bruke tid på oppgaver som kan overlates til andre, og få
+              mer rom til det som virkelig betyr noe.
+            </p>
+          </article>
+
+          <article class="vo-benefit-card">
+            <div class="vo-benefit-icon">
+              <img src="img/handshake.png" alt="" />
+            </div>
+            <h3>Trygghet og forutsigbarhet</h3>
+            <p>
+              Vit at hjelpen kommer til avtalt tid og blir utført med kvalitet
+              og omtanke – hver eneste gang.
+            </p>
+          </article>
+
+          <article class="vo-benefit-card">
+            <div class="vo-benefit-icon">
+              <img src="img/house.png" alt="" />
+            </div>
+            <h3>Et rent og trivelig hjem</h3>
+            <p>
+              Opplev følelsen av et ryddig og rent hjem uten stress, rot eller
+              bekymringer.
+            </p>
+          </article>
+
+          <article class="vo-benefit-card">
+            <div class="vo-benefit-icon">
+              <img src="img/smile.png" alt="" />
+            </div>
+            <h3>Mindre stress, mer ro</h3>
+            <p>
+              Få en enklere hverdag med mindre belastning og mer overskudd –
+              både for deg og dine nærmeste.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="vo-editorial-section">
+      <div class="container">
+        <div class="vo-editorial-grid">
+          <div class="vo-editorial-content">
+            <h2>Omsorg og hjelp tilpasset hverdagen</h2>
+
+            <p>
+              Vestland Omsorg tilbyr hjemmehjelp, avlastning, vaskehjelp,
+              flyttevask og vask for bedrift. Vi jobber med fokus på trygghet,
+              fleksibilitet og personlig oppfølging, slik at både familier og
+              eldre får en enklere og mer forutsigbar hverdag.
+            </p>
+
+            <a href="omoss.html" class="vo-editorial-btn">
+              <span class="vo-editorial-btn-text">Les mer om oss →</span>
+            </a>
+          </div>
+          <div class="vo-editorial-media-wrap">
+            <div class="vo-editorial-media">
+              <img src="img/hh.png" alt="Vestland Omsorg" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="vo-testimonials">
+      <div class="vo-testimonials__container">
+        <div class="vo-testimonials__head">
+          <span class="vo-testimonials__eyebrow">HVA KUNDENE VÅRE SIER</span>
+          <h2>Trygt valgt av familier og kunder</h2>
+        </div>
+
+        <div class="vo-testimonials__viewport">
+          <div class="vo-testimonials__track">
+            <!-- SETT 1 -->
+            <article class="vo-testimonial-card">
+              <div class="vo-testimonial-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                “Responsivitet, punktlighet, kvalitet, profesjonalitet og valuta
+                for pengene.”
+              </p>
+              <div class="vo-testimonial-divider"></div>
+              <div class="vo-testimonial-meta">
+                <strong>Stine Rob Nessestrand</strong>
+                <span>Google-anmeldelse </span>
+              </div>
+            </article>
+
+            <article class="vo-testimonial-card">
+              <div class="vo-testimonial-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                “Brukte Øygarden Omsorg til utvask av leilighet. Hyggelige folk
+                og fine priser. Hadde god kommunikasjon hele veien, og fikk
+                raskt svar om det var noe jeg lurte på. Og ikke minst var det
+                veldig bra utført. Anbefales på det sterkeste! 😀”
+              </p>
+              <div class="vo-testimonial-divider"></div>
+              <div class="vo-testimonial-meta">
+                <strong>Marianne Rønning</strong>
+                <span>Google-anmeldelse </span>
+              </div>
+            </article>
+
+            <article class="vo-testimonial-card">
+              <div class="vo-testimonial-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                “Veldig trivelige folk. Arbeidet (flyttevask) ble utført i
+                henhold til avtalen og de svarte på alle spørsmål. Betalte med
+                vipps.”
+              </p>
+              <div class="vo-testimonial-divider"></div>
+              <div class="vo-testimonial-meta">
+                <strong>Øy Wols</strong>
+                <span>Google-anmeldelse </span>
+              </div>
+            </article>
+
+            <article class="vo-testimonial-card">
+              <div class="vo-testimonial-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                “Brukte de til utvask av leilighet. Flott utført vask av
+                leilighet og effektive.”
+              </p>
+              <div class="vo-testimonial-divider"></div>
+              <div class="vo-testimonial-meta">
+                <strong>Karoline</strong>
+                <span>Google-anmeldelse</span>
+              </div>
+            </article>
+
+            <!-- SETT 2 (duplisert for sømløs loop) -->
+            <article class="vo-testimonial-card">
+              <div class="vo-testimonial-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                “Responsivitet, punktlighet, kvalitet, profesjonalitet og valuta
+                for pengene.”
+              </p>
+              <div class="vo-testimonial-divider"></div>
+              <div class="vo-testimonial-meta">
+                <strong>Stine Rob Nessestrand</strong>
+                <span>Google-anmeldelse</span>
+              </div>
+            </article>
+
+            <article class="vo-testimonial-card">
+              <div class="vo-testimonial-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                “Brukte Øygarden Omsorg til utvask av leilighet. Hyggelige folk
+                og fine priser. Hadde god kommunikasjon hele veien, og fikk
+                raskt svar om det var noe jeg lurte på. Og ikke minst var det
+                veldig bra utført. Anbefales på det sterkeste! 😀”
+              </p>
+              <div class="vo-testimonial-divider"></div>
+              <div class="vo-testimonial-meta">
+                <strong>Marianne Rønning</strong>
+                <span>Google-anmeldelse </span>
+              </div>
+            </article>
+
+            <article class="vo-testimonial-card">
+              <div class="vo-testimonial-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                “Veldig trivelige folk. Arbeidet (flyttevask) ble utført i
+                henhold til avtalen og de svarte på alle spørsmål. Betalte med
+                vipps.”
+              </p>
+              <div class="vo-testimonial-divider"></div>
+              <div class="vo-testimonial-meta">
+                <strong>Øy Wols</strong>
+                <span>Google-anmeldelse </span>
+              </div>
+            </article>
+
+            <article class="vo-testimonial-card">
+              <div class="vo-testimonial-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p>
+                “Brukte de til utvask av leilighet. Flott utført vask av
+                leilighet og effektive.”
+              </p>
+              <div class="vo-testimonial-divider"></div>
+              <div class="vo-testimonial-meta">
+                <strong>Karoline</strong>
+                <span>Google-anmeldelse </span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="vo-testimonials__cta">
+          <a href="#" class="vo-testimonials__btn">
+            <img src="img/gl.png" alt="Google" />
+            <span>Alle anmeldelser</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="vo-editorial-section padding-top">
+      <div class="container">
+        <div class="vo-editorial-grid">
+          <div class="vo-editorial-media-wrap">
+            <div class="vo-editorial-media">
+              <img src="img/rnhold.jpg" alt="Vestland Omsorg" />
+            </div>
+          </div>
+
+          <div class="vo-editorial-content">
+            <h2>Vaskehjelp rent, ryddig og pålitelig</h2>
+
+            <p>
+              Vi leverer grundig renhold med fokus på kvalitet, trivsel og et
+              hjem eller arbeidsmiljø som føles godt å være i.
+            </p>
+            <div class="vo-editorial-checklist">
+              <div class="vo-check-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Fast eller fleksibel vaskehjelp etter behov</span>
+              </div>
+
+              <div class="vo-check-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Grundig rengjøring av alle rom</span>
+              </div>
+
+              <div class="vo-check-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Pålitelige og erfarne renholdere</span>
+              </div>
+
+              <div class="vo-check-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Miljøvennlige produkter og metoder</span>
+              </div>
+
+              <div class="vo-check-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Trygg og forutsigbar oppfølging</span>
+              </div>
+            </div>
+
+            <a href="omoss.html" class="vo-editorial-btn">
+              <span class="vo-editorial-btn-text"
+                >Mer om Renholdstjeneste →</span
+              >
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="news" id="nyheter">
+      <div class="container">
+        <div class="news-head">
+          <h2 class="news-title">Lesestoff</h2>
+
+          <a class="news-all" href="aktuelt.html">
+            Se alle artikler <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="news-grid">
+          <!-- Card 1 -->
+          <article class="news-card">
+            <a class="news-media" href="aktuelt.html">
+              <img src="img/livv.png" alt="Nyhetsbilde" loading="lazy" />
+            </a>
+
+            <div class="news-meta">
+              <div class="news-date">
+                <span class="news-day">01.11.2022</span>
+                <span class="news-type">Aktuelt</span>
+              </div>
+
+              <div class="news-tags">
+                <span class="news-tag">Nyheter</span>
+                <span class="news-tag news-tag--soft">Renholdstjeneste</span>
+              </div>
+            </div>
+
+            <h3 class="news-h3">
+              <a href="aktuelt.html"
+                >Vi er en offentlig godkjent renholdsbedrift, med kontor på
+                Kleppe. ☺️</a
+              >
+            </h3>
+
+            <a class="news-read" href="aktuelt.html">
+              Les mer <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="news-card">
+            <a class="news-media" href="aktuelt.html">
+              <img src="img/ogo.webp" alt="Nyhetsbilde" loading="lazy" />
+            </a>
+
+            <div class="news-meta">
+              <div class="news-date">
+                <span class="news-day">04.03.26</span>
+                <span class="news-type">Artikkel</span>
+              </div>
+
+              <div class="news-tags">
+                <span class="news-tag">Rapport</span>
+              </div>
+            </div>
+
+            <h3 class="news-h3">
+              <a href="aktuelt.html"
+                >Ønsker alle våre kunder og følgere en god fredag ❤️</a
+              >
+            </h3>
+
+            <a class="news-read" href="aktuelt.html">
+              Les mer <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="news-card">
+            <a class="news-media" href="aktuelt.html">
+              <img src="img/img4.jpg" alt="Nyhetsbilde" loading="lazy" />
+            </a>
+
+            <div class="news-meta">
+              <div class="news-date">
+                <span class="news-day">08.04.26</span>
+                <span class="news-type">Artikkel</span>
+              </div>
+
+              <div class="news-tags">
+                <span class="news-tag">Artikkel</span>
+              </div>
+            </div>
+
+            <h3 class="news-h3">
+              <a href="aktuelt.html"
+                >Ta kontakt med oss for en nærmere prat, vi har tid til deg!
+                ❤️</a
+              >
+            </h3>
+
+            <a class="news-read" href="aktuelt.html">
+              Les mer <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer" id="footer">
+      <div class="container">
+        <!-- TOPP -->
+        <div class="footer-top">
+          <a
+            class="footer-brand"
+            href="index.html"
+            aria-label="Vestland Omsorg"
+          >
+            <img src="img/ulogo.png" alt="Vestland Omsorg logo" />
+          </a>
+
+          <form class="footer-newsletter" action="#" method="post">
+            <label class="sr-only" for="newsletterEmail">E-post</label>
+            <input
+              id="newsletterEmail"
+              name="email"
+              type="email"
+              placeholder="Din e-postadresse..."
+              autocomplete="email"
+              required
+            />
+            <button type="submit">Motta tilbud og informasjon</button>
+            <span class="footer-newsline" aria-hidden="true"></span>
+          </form>
+        </div>
+
+        <!-- MIDT -->
+        <div class="footer-hero-links" aria-label="Hurtiglenker">
+          <a href="booking.html" class="footer-hero-link">Bestill tjeneste</a>
+          <a href="tjenester.html" class="footer-hero-link">Våre tjenester</a>
+          <a href="omoss.html" class="footer-hero-link">Om oss</a>
+          <a href="kontakt.html" class="footer-hero-link">Kontakt oss</a>
+        </div>
+
+        <!-- BUNN -->
+        <div class="footer-bottom">
+          <nav class="footer-cols" aria-label="Footer lenker">
+            <div class="footer-col">
+              <p class="footer-col-title">Om Vestland Omsorg</p>
+              <ul>
+                <li><a href="omoss.html">Om oss</a></li>
+                <li><a href="omoss.html">Vår visjon</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <p class="footer-col-title">Tjenester</p>
+              <ul>
+                <li><a href="hjemmehjelp.html">Hjemmehjelp</a></li>
+                <li><a href="avlastning.html">Avlastning</a></li>
+                <li><a href="vaskehjelp.html">Vaskehjelp</a></li>
+                <li><a href="flyttevask.html">Flyttevask</a></li>
+                <li><a href="bedriftsvask.html">Bedrift</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-col">
+              <p class="footer-col-title">Informasjon</p>
+              <ul>
+                <li><a href="#">Personvern</a></li>
+                <li><a href="#">Vilkår</a></li>
+                <li><a href="#">Ofte stilte spørsmål</a></li>
+              </ul>
+            </div>
+          </nav>
+
+          <div class="footer-right">
+            <address class="footer-contact">
+              <p>Vestland, Norge</p>
+              <p>
+                <a href="mailto:post@vestlandomsorg.no">
+                  kontakt@vestlandomsorg.no
+                </a>
+              </p>
+              <p>Org.nr: 825 182 942</p>
+            </address>
+
+            <div class="footer-social" aria-label="Sosiale medier">
+              <a href="#" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="#" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="u-foot">
+      <div class="container">
+        <div class="row-foot">
+          <div class="l-foot">
+            <p>© 2026 Vestland Omsorg. Alle rettigheter reservert.</p>
+          </div>
+          <div class="r-foot">
+            <p>
+              Design og utvikling av
+              <a href="https://digitalsynlig.no/" class="link">
+                Digitalsynlig.no
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        const scroller = document.getElementById("blogScroller");
+        const prev = document.querySelector(".blog-prev");
+        const next = document.querySelector(".blog-next");
+
+        function step() {
+          return Math.max(320, Math.floor(scroller.clientWidth * 0.9));
+        }
+        function update() {
+          prev.disabled = scroller.scrollLeft <= 4;
+          next.disabled =
+            scroller.scrollLeft >=
+            scroller.scrollWidth - scroller.clientWidth - 4;
+        }
+        prev.addEventListener("click", () => {
+          scroller.scrollBy({ left: -step(), behavior: "smooth" });
+        });
+        next.addEventListener("click", () => {
+          scroller.scrollBy({ left: step(), behavior: "smooth" });
+        });
+        scroller.addEventListener("scroll", update, { passive: true });
+        window.addEventListener("load", update);
+        window.addEventListener("resize", update);
+      })();
+    </script>
+
+    <script>
+      (function () {
+        const items = document.querySelectorAll(".goals .acc-item");
+
+        items.forEach((item) => {
+          const btn = item.querySelector(".acc-trigger");
+          const panel = item.querySelector(".acc-panel");
+          const icon = item.querySelector(".acc-icon");
+
+          btn.addEventListener("click", () => {
+            const isOpen = btn.getAttribute("aria-expanded") === "true";
+
+            // close all
+            items.forEach((other) => {
+              const b = other.querySelector(".acc-trigger");
+              const p = other.querySelector(".acc-panel");
+              const i = other.querySelector(".acc-icon");
+              b.setAttribute("aria-expanded", "false");
+              p.hidden = true;
+              i.textContent = "+";
+            });
+
+            // open current if it was closed
+            if (!isOpen) {
+              btn.setAttribute("aria-expanded", "true");
+              panel.hidden = false;
+              icon.textContent = "−";
+            }
+          });
+        });
+      })();
+    </script>
+
+    <!-- ✅ JS (place before </body>) -->
+    <script>
+      (() => {
+        const hero = document.querySelector(".hero-reveal");
+        if (!hero) return;
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                hero.classList.add("is-visible");
+                observer.disconnect();
+              }
+            });
+          },
+          { threshold: 0.35 },
+        );
+
+        observer.observe(hero);
+      })();
+    </script>
+
+    <script>
+      const openSearchBtn = document.getElementById("openSearch");
+      const closeSearchBtn = document.getElementById("closeSearch");
+      const searchOverlay = document.getElementById("searchOverlay");
+      const searchInput = document.getElementById("searchInput");
+      const searchItems = document.querySelectorAll(".search-result-item");
+      const searchNoResults = document.getElementById("searchNoResults");
+
+      function openSearchOverlay() {
+        searchOverlay.classList.add("active");
+        searchOverlay.setAttribute("aria-hidden", "false");
+        document.body.classList.add("search-open");
+
+        setTimeout(() => {
+          searchInput.focus();
+        }, 120);
+      }
+
+      function closeSearchOverlay() {
+        searchOverlay.classList.remove("active");
+        searchOverlay.setAttribute("aria-hidden", "true");
+        document.body.classList.remove("search-open");
+        searchInput.value = "";
+        filterSearchResults("");
+      }
+
+      function filterSearchResults(query) {
+        const searchTerm = query.toLowerCase().trim();
+        let visibleCount = 0;
+
+        searchItems.forEach((item) => {
+          const text = item
+            .querySelector(".search-result-text")
+            .textContent.toLowerCase();
+          const keywords = item.dataset.keywords.toLowerCase();
+
+          const isMatch =
+            text.includes(searchTerm) || keywords.includes(searchTerm);
+
+          if (isMatch || searchTerm === "") {
+            item.style.display = "inline-flex";
+            visibleCount++;
+          } else {
+            item.style.display = "none";
+          }
+        });
+
+        if (visibleCount === 0) {
+          searchNoResults.classList.add("show");
+        } else {
+          searchNoResults.classList.remove("show");
+        }
+      }
+
+      openSearchBtn.addEventListener("click", openSearchOverlay);
+      closeSearchBtn.addEventListener("click", closeSearchOverlay);
+
+      searchInput.addEventListener("input", (e) => {
+        filterSearchResults(e.target.value);
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && searchOverlay.classList.contains("active")) {
+          closeSearchOverlay();
+        }
+      });
+
+      searchOverlay.addEventListener("click", (e) => {
+        if (e.target === searchOverlay) {
+          closeSearchOverlay();
+        }
+      });
+    </script>
+
+    <script>
+      const hamburger = document.querySelector(".hamburger");
+      const navMenu = document.querySelector(".nav-menu");
+      const navLinks = document.querySelectorAll(".nav-link");
+
+      if (hamburger && navMenu) {
+        hamburger.addEventListener("click", () => {
+          hamburger.classList.toggle("active");
+          navMenu.classList.toggle("active");
+          document.body.classList.toggle("no-scroll");
+        });
+
+        navLinks.forEach((link) => {
+          link.addEventListener("click", () => {
+            hamburger.classList.remove("active");
+            navMenu.classList.remove("active");
+            document.body.classList.remove("no-scroll");
+          });
+        });
+
+        window.addEventListener("resize", () => {
+          if (window.innerWidth > 992) {
+            hamburger.classList.remove("active");
+            navMenu.classList.remove("active");
+            document.body.classList.remove("no-scroll");
+          }
+        });
+      }
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const revealHero = document.querySelector(".reveal-hero");
+        if (!revealHero) return;
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                revealHero.classList.add("is-visible");
+                observer.unobserve(revealHero);
+              }
+            });
+          },
+          {
+            threshold: 0.18,
+            rootMargin: "0px 0px -40px 0px",
+          },
+        );
+
+        observer.observe(revealHero);
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const revealHero = document.querySelector(".reveal-hero");
+        if (!revealHero) return;
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                revealHero.classList.add("is-visible");
+                observer.unobserve(revealHero);
+              }
+            });
+          },
+          {
+            threshold: 0.18,
+            rootMargin: "0px 0px -40px 0px",
+          },
+        );
+
+        observer.observe(revealHero);
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const submenuToggle = document.querySelector(".nav-link-toggle");
+        const submenuItem = document.querySelector(".has-submenu");
+
+        if (submenuToggle && submenuItem) {
+          submenuToggle.addEventListener("click", function () {
+            if (window.innerWidth <= 992) {
+              submenuItem.classList.toggle("is-open");
+
+              const expanded = submenuItem.classList.contains("is-open");
+              submenuToggle.setAttribute(
+                "aria-expanded",
+                expanded ? "true" : "false",
+              );
+            }
+          });
+        }
+      });
+    </script>
+
+    <script src="js/app.js"></script>
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  </body>
+</html>
